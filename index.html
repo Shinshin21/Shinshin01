@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ချေးငွေလျှောက်လွှာပုံစံ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2 id="header-title" class="logo-text">Wealth Finance</h2>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="my">မြန်မာ</button>
+                <button class="lang-btn" data-lang="en">English</button>
+            </div>
+        </div>
+        <h1 id="form-title">ချေးငွေလျှောက်လွှာပုံစံ</h1>
+        <form action="#" method="post" id="loan-form">
+            <div class="form-group">
+                <label for="full-name" data-label-my="အမည်အပြည့်အစုံ" data-label-en="Full Name">အမည်အပြည့်အစုံ</label>
+                <input type="text" id="full-name" name="fullName" required>
+            </div>
+            <div class="form-group">
+                <label for="nrc-number" data-label-my="မှတ်ပုံတင်နံပါတ်" data-label-en="NRC Number">မှတ်ပုံတင်နံပါတ်</label>
+                <input type="text" id="nrc-number" name="nrcNumber" required>
+            </div>
+            <div class="form-group">
+                <label for="phone-number" data-label-my="ဖုန်းနံပါတ်" data-label-en="Phone Number">ဖုန်းနံပါတ်</label>
+                <input type="tel" id="phone-number" name="phoneNumber" required>
+            </div>
+            <div class="form-group">
+                <label for="address" data-label-my="လိပ်စာ" data-label-en="Address">လိပ်စာ</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="occupation" data-label-my="အလုပ်အကိုင်" data-label-en="Occupation">အလုပ်အကိုင်</label>
+                <input type="text" id="occupation" name="occupation" required>
+            </div>
+            <div class="form-group">
+                <label for="loan-usage" data-label-my="ချေးငွေသုံးစွဲမည့်နေရာ" data-label-en="Loan Usage">ချေးငွေသုံးစွဲမည့်နေရာ</label>
+                <select id="loan-usage" name="loanUsage" required>
+                    <option value="" disabled selected>ရွေးချယ်ပါ</option>
+                    <option value="small-business">အသေးစားလုပ်ငန်း</option>
+                    <option value="personal">ပုဂ္ဂိုလ်ရေးရာ သုံးစွဲမှု</option>
+                    <option value="large-business">အကြီးစားလုပ်ငန်း</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="nrc-front-upload" data-label-my="မှတ်ပုံတင် (ရှေ့)" data-label-en="Upload NRC (Front)">မှတ်ပုံတင် (ရှေ့)</label>
+                <input type="file" id="nrc-front-upload" name="nrcFrontUpload" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="nrc-back-upload" data-label-my="မှတ်ပုံတင် (နောက်)" data-label-en="Upload NRC (Back)">မှတ်ပုံတင် (နောက်)</label>
+                <input type="file" id="nrc-back-upload" name="nrcBackUpload" accept="image/*" required>
+            </div>
+             <div class="form-group">
+                <label for="household-form-upload" data-label-my="အိမ်ထောင်စုဇယားပုံ" data-label-en="Upload Household Form">အိမ်ထောင်စုဇယားပုံ</label>
+                <input type="file" id="household-form-upload" name="householdFormUpload" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="loan-amount" data-label-my="ချေးငွေပမာဏ (MMK)" data-label-en="Requested Loan Amount (MMK)">
+                    ချေးငွေပမာဏ (MMK)
+                    <span class="helper-text" data-helper-my="(သင့်အတွက် လိုအပ်သည့်ပမာဏ)" data-helper-en="(The amount you need)">(သင့်အတွက် လိုအပ်သည့်ပမာဏ)</span>
+                </label>
+                <input type="number" id="loan-amount" name="loanAmount" required>
+            </div>
+            <div class="form-group">
+                <label for="loan-term" data-label-my="ချေးငွေသက်တမ်း" data-label-en="Loan Term">ချေးငွေသက်တမ်း</label>
+                <select id="loan-term" name="loanTerm" required>
+                    <option value="" disabled selected>ရွေးချယ်ပါ</option>
+                    <option value="3">၃ လ</option>
+                    <option value="6">၆ လ</option>
+                    <option value="12">၁၂ လ</option>
+                    <option value="36">၃ နှစ်</option>
+                    <option value="60">၅ နှစ်</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="loan-purpose" data-label-my="ချေးငွေရယူလိုသည့်ရည်ရွယ်ချက်" data-label-en="Loan Purpose">
+                    ချေးငွေရယူလိုသည့်ရည်ရွယ်ချက်
+                    <span class="helper-text" data-helper-my="(ပြည့်စုံစွာ ရေးသားပါ)" data-helper-en="(Write in detail)">(ပြည့်စုံစွာ ရေးသားပါ)</span>
+                </label>
+                <textarea id="loan-purpose" name="loanPurpose" rows="3" required></textarea>
+            </div>
+            <button type="submit" id="submit-btn" data-btn-my="တင်သွင်းရန်" data-btn-en="Submit" disabled>တင်သွင်းရန်</button>
+        </form>
+    </div>
+    <div class="success-message" style="display: none;">
+        <h2 id="success-title"></h2>
+        <p id="success-text"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
